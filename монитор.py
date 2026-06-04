@@ -1,8 +1,4 @@
-#!/usr/bin/env python3
-"""
-Resource Monitor - Локальная система мониторинга ресурсов ПК
-Упрощенная версия для Windows без модуля curses
-"""
+
 
 import os
 import sys
